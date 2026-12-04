@@ -18,5 +18,5 @@ correção.
 
 | Versão | Mudança | Motivo |
 |---|---|---|
-| v1 | "veja se o login funciona" | a IA leu o código e disse que funcionava; na tela, o cadastro estava bloqueado |
+| v1 | "revise o login e o cadastro e aponte os erros" | a IA leu o código e não apontou erro; na tela, o cadastro estava bloqueado (ver [falhas.md](falhas.md)) |
 | v2 | clicar no navegador, com casos de erro e F5 | o F5 numa página logada mandava para /entrar, e só apareceu clicando |
