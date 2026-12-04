@@ -86,6 +86,27 @@ São classes puras: não acessam o banco e têm teste JUnit.
 - **Motor de matching** (`matching/MotorMatching`): nota de 0 a 100 por critérios ponderados (elegibilidade, área, perfil, tese e competências), com pesos por trilha e a explicação de cada ponto.
 - **Etapas do envio** (`candidatura/EtapaDoEnvio`): cada parte da candidatura (participantes, notas, anexos) confere o que é dela antes do envio, sem mexer no serviço da candidatura.
 
+## IA no projeto
+
+O produto **não usa API de IA**: o matching, a elegibilidade e a máquina de estados são regras explícitas, com teste, porque cada nota e cada recusa precisam de explicação. Para rodar o Up Hub, **nenhuma chave de IA é necessária**.
+
+A IA foi usada no desenvolvimento: Claude para código, revisões, guias, testes e roteiro, e Gemini para avaliar os ensaios. Os prompts, com as versões e as falhas, ficam em [`docs/prompts/`](docs/prompts/README.md).
+
+## Variáveis de ambiente
+
+| Variável | Onde | Para quê |
+|---|---|---|
+| `DB_URL`, `DB_USER`, `DB_PASSWORD` | back-end | conexão com o PostgreSQL (JDBC) |
+| `JWT_SECRET` | back-end | chave do token de login: 48 bytes aleatórios em base64 |
+| `PORT` | back-end | porta da API (padrão 8080) |
+| `CORS_ORIGENS` | back-end | endereços do front que podem chamar a API, separados por vírgula |
+| `FRONT_URL` | back-end | endereço do front nos links dos e-mails (convite, senha) |
+| `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` | back-end | envio de e-mail pelo Gmail (OAuth). Sem elas, o e-mail sai no log do back-end |
+| `MAIL_REMETENTE` | back-end | remetente dos e-mails |
+| `VITE_API_URL` | front-end | endereço da API (`.env.development` e `.env.production`) |
+
+Em produção, as variáveis do back-end ficam no painel do Render, e a do front no `.env.production`. Nenhum valor real vai para o GitHub.
+
 ## Rodar no computador
 
 **Pré-requisitos:** Java 21, Maven, Node 22 e um PostgreSQL 16.
