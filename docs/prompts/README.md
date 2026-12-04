@@ -6,7 +6,7 @@ Os prompts que a Squad 3 usou com IA para construir o Up Hub. O produto **não c
 
 | Ferramenta | Plano | Uso |
 |---|---|---|
-| Claude (Anthropic) | pago, conta do Scrum Master | revisão de PRs, lógica do back-end, migrations, guias da API para o front, testes de ponta a ponta, roteiro e ensaio da apresentação |
+| Claude (Anthropic) | Pro, conta do Scrum Master | revisão de PRs, lógica do back-end, migrations, guias da API para o front, testes de ponta a ponta, roteiro e ensaio da apresentação |
 | Gemini (Google) | gratuito | transcrição e avaliação do vídeo de ensaio, comparada com a transcrição do Whisper |
 | Whisper medium (local, sherpa-onnx) | gratuito | transcrição literal do ensaio, para achar dicção e muletas |
 
@@ -25,7 +25,7 @@ Os prompts que a Squad 3 usou com IA para construir o Up Hub. O produto **não c
 
 ## Rastreabilidade
 
-Cada arquivo tem uma seção **Versões**, com o que mudou e o motivo. As mudanças entram por pull request, então o histórico do Git mostra quem mudou o quê e quando:
+Cada prompt (arquivos 00 a 06) tem uma seção **Versões**, com o que mudou e o motivo. As mudanças entram por pull request, então o histórico do Git mostra quem mudou o quê e quando:
 
 ```
 git log --follow -p docs/prompts/01-revisao-de-pr.md
