@@ -16,5 +16,5 @@ Ligue a tela {tela} na API, sem mudar o visual do Figma.
 
 | Versão | Mudança | Motivo |
 |---|---|---|
-| v1 | "complete todas as telas" | gerou um PR com 176 arquivos, que passou por cima do trabalho de um membro e foi revertido (PR #82) |
-| v2 | uma tela por vez, um PR por assunto, e a regra de não mexer no trabalho dos outros | o front completo voltou depois por decisão da squad (PR #83), já revisado e testado |
+| v1 | ligar a tela na API, com carregando, vazio e erro | primeira versão |
+| v2 | regra de responsividade: nada passa da largura em 360, 390 e 768px, e o desktop fica igual pixel a pixel | a auditoria no celular achou telas passando da largura (até 887px numa tela de 390px) |
